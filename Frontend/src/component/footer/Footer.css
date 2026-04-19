@@ -1,0 +1,96 @@
+/*==========================================FOOTER====================================================*/
+.Footer {
+  background-color: #333333;
+  box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.05);
+  padding: 40px 40px 20px;
+  color: #ffffff;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.footer-brand {
+  max-width: 300px;
+}
+
+.footer-brand h2 {
+  font-size: 1.4rem;
+  margin-top: 8px;
+  color: #fffaf9;
+}
+
+.footer-brand p {
+  font-size: 0.9rem;
+  color: #ffffff;
+  margin-top: 4px;
+}
+
+.footer-links h4,
+.footer-contact h4 {
+  margin-bottom: 12px;
+  font-size: 1.1rem;
+}
+
+.footer-links a {
+  display: block;
+  text-decoration: none;
+  color: #ffffff;
+  margin-bottom: 8px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #c5d98a;
+}
+
+.footer-contact p {
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  padding-top: 15px;
+  border-top: 1px solid #555;
+  font-size: 0.85rem;
+  color: #ffffff;
+}
+
+/* ── TABLET (≤768px) ── */
+@media (max-width: 768px) {
+  .Footer {
+    padding: 30px 24px 16px;
+  }
+
+  .footer-container {
+    gap: 28px;
+  }
+
+  .footer-brand {
+    max-width: 100%;
+  }
+}
+
+/* ── MOBILE (≤520px) ── */
+@media (max-width: 520px) {
+  .Footer {
+    padding: 28px 16px 16px;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    gap: 24px;
+    text-align: center;
+  }
+
+  .footer-links a {
+    display: inline-block;
+    margin: 0 8px 8px;
+  }
+}

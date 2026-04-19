@@ -1,0 +1,140 @@
+/*=============================== HOME ==================================*/
+.home {
+  height: 100vh;
+  background-image: url("https://i.pinimg.com/1200x/d6/0d/a6/d60da671cbf208ddb5320b26fe590725.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+.home-overlay {
+  position: relative;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 8%;
+}
+
+.home-content {
+  text-align: right;
+  max-width: 650px;
+  padding: 20px;
+  color: #020202;
+}
+
+.home-content h1 {
+  font-size: 3.4rem;
+  margin: 10px 0;
+  font-family: 'Pacifico', cursive;
+  font-weight: 400;
+  letter-spacing: 1px;
+  line-height: 1.2;
+}
+
+.tagline {
+  font-size: 1.25rem;
+  font-weight: 500;
+  margin-bottom: 25px;
+  color: #020202;
+  font-family: 'Poppins', sans-serif;
+  letter-spacing: 0.5px;
+}
+
+.home-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+}
+
+.btn {
+  text-decoration: none;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  font-family: 'Poppins', sans-serif;
+}
+
+.btn.primary {
+  background-color: #3e2a23;
+  color: #fff;
+}
+
+.btn.primary:hover {
+  background-color: #5a3a30;
+  transform: translateY(-2px);
+}
+
+.btn.secondary {
+  border: 2px solid #3e2a23;
+  color: #3e2a23;
+}
+
+.btn.secondary:hover {
+  background-color: #3e2a23;
+  color: #fff;
+}
+
+/* ── TABLET (≤1024px) ── */
+@media (max-width: 1024px) {
+  .home-content h1 {
+    font-size: 2.8rem;
+  }
+
+  .tagline {
+    font-size: 1.1rem;
+  }
+}
+
+/* ── MOBILE (≤768px) ── */
+@media (max-width: 768px) {
+  .home-overlay {
+    justify-content: center;
+    padding-right: 0;
+    padding: 0 20px;
+    background: rgba(255, 255, 255, 0.15);
+  }
+
+  .home-content {
+    text-align: center;
+    max-width: 100%;
+  }
+
+  .home-content h1 {
+    font-size: 2.2rem;
+  }
+
+  .tagline {
+    font-size: 1rem;
+  }
+
+  .home-buttons {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .btn {
+    padding: 10px 22px;
+    font-size: 0.9rem;
+  }
+}
+
+/* ── SMALL PHONE (≤480px) ── */
+@media (max-width: 480px) {
+  .home-content h1 {
+    font-size: 1.8rem;
+  }
+
+  .tagline {
+    font-size: 0.9rem;
+  }
+
+  .home-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+}
